@@ -64,6 +64,7 @@ A frontend practice project built using HTML and CSS.
 
 ## Connect With Me
 
+
 - GitHub: https://github.com/vikassingh-dev
 - LinkedIn: [Add your LinkedIn URL]
 - Portfolio: [Add your Portfolio URL]
@@ -73,3 +74,18 @@ A frontend practice project built using HTML and CSS.
 ### Thanks for visiting my profile!
 
 I'm always learning, building and improving my development skills.
+
+## Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/vikas-singh-b2ba83344/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>
+
+## My Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,mysql,git,github" />
+</p>
+
