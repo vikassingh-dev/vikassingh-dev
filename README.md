@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi, I'm Vikas Singh 👋
 
-<!--
-**vikassingh-dev/vikassingh-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Full Stack Developer | BCA Final Year Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BCA final-year student at United Institute of Management, passionate about learning software development and building practical projects.
+
+I'm currently improving my programming skills and working towards becoming a Full Stack Developer.
+
+---
+
+## About Me
+
+- 🎓 BCA Final Year Student (2027)
+- 💻 Aspiring Full Stack Developer
+- 🌱 Currently learning Java, Python and Web Development
+- 🚀 Interested in building real-world applications
+- 🎯 Looking for Full Stack Developer Internships
+- 📍 India
+
+## Technical Skills
+
+**Programming Languages**
+- Java (Basic)
+- Python
+- C
+- C++ (Basic)
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+
+**Database**
+- MySQL
+
+**Tools**
+- Git
+- GitHub
+- IntelliJ IDEA
+
+## Featured Projects
+
+### 1. CareerBridgeAI
+A career-oriented web application currently under development.
+
+Tech Stack: Java, Spring Boot, MySQL, HTML, CSS, JavaScript.
+
+### 2. Tic Tac Toe Game
+A browser-based game developed using HTML, CSS and JavaScript.
+
+### 3. Amazon Frontend Clone
+A frontend practice project built using HTML and CSS.
+
+---
+
+## Currently Working On
+
+- Improving Java and Python programming skills
+- Learning backend development with Spring Boot
+- Building and improving full-stack projects
+- Practicing MySQL and database management
+
+## Connect With Me
+
+- GitHub: https://github.com/vikassingh-dev
+- LinkedIn: [Add your LinkedIn URL]
+- Portfolio: [Add your Portfolio URL]
+
+---
+
+### Thanks for visiting my profile!
+
+I'm always learning, building and improving my development skills.
